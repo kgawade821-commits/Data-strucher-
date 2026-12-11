@@ -1,0 +1,18 @@
+===== SMART LIBRARY MANAGEMENT =====
+1. Add Book
+2. Display Books
+3. Search Book
+4. Delete Book
+5. Sort Books by Title
+6. Display Books by Department
+7. Exit
+
+Enter your choice: 1
+
+Enter Book ID: 101
+Enter Book Title: Data Structures
+Enter Author Name: Mark Allen
+Enter Category: Computer Science
+Enter Department: AIML
+
+Book added successfully!
